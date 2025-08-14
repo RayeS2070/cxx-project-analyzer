@@ -1,0 +1,13 @@
+# IDE
+.idea
+.vscode
+
+# build
+build*
+
+# hack
+third_party
+
+#
+imgui.ini
+*.log

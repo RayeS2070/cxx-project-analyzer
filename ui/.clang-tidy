@@ -1,0 +1,52 @@
+---
+# .clang-tidy — WebKit-style configuration
+
+Checks: >
+  clang-analyzer-alpha.*,
+  clang-analyzer-nullability.*,
+  clang-analyzer-optin.cplusplus.*,
+  clang-analyzer-security.*,
+  clang-analyzer-unix.*,
+  bugprone-*,
+  performance-*,
+  portability-*,
+  modernize-*,
+  cppcoreguidelines-*,
+  hicpp-*,
+  readability-*,
+  -readability-magic-numbers,
+  -readability-identifier-naming,
+  -modernize-use-trailing-return-type,
+  -modernize-pass-by-value,
+  -hicpp-no-array-decay,
+  -hicpp-vararg,
+  -cppcoreguidelines-pro-type-vararg,
+  -cppcoreguidelines-no-malloc,
+  -misc-non-private-member-variables-in-classes,
+  -misc-unused-parameters
+
+CheckOptions:
+  # Максимальная длина функции (строк) до предупреждения
+  - key:             readability-function-size.LineThreshold
+    value:           '200'
+
+  # modernize-use-auto: подставлять auto, когда имя типа ≥ 5 символов
+  - key:             modernize-use-auto.MinTypeNameLength
+    value:           '5'
+
+  # google-readability-braces-around-statements
+  - key:             google-readability-braces-around-statements.ShortStatementLines
+    value:           '2'
+
+  # cppcoreguidelines-avoid-magic-numbers: игнорируем 0 и 1
+  - key:             cppcoreguidelines-avoid-magic-numbers.IgnoredNumericLiterals
+    value:           '0,1'
+
+  # Именование: типы — CamelCase, функции/переменные — lower_case (WebKit чаще использует lowerCamelCase,
+  # но тут можно донастроить под свои нужды)
+  - key:             readability-identifier-naming.TypeCase
+    value:           CamelCase
+  - key:             readability-identifier-naming.FunctionCase
+    value:           lower_case
+  - key:             readability-identifier-naming.VariableCase
+    value:           lower_case

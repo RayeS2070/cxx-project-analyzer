@@ -1,0 +1,33 @@
+{
+  "dependencies": [
+    "boost-headers",
+    "boost-program-options",
+    {
+      "name": "boost-stacktrace",
+      "features": [
+        "backtrace"
+      ]
+    },
+    "ctre",
+    "fmt",
+    "glm",
+    "gtest",
+    {
+      "name": "imgui",
+      "default-features": false,
+      "features": [
+        "glfw-binding",
+        "vulkan-binding"
+      ]
+    },
+    {
+      "name": "llvm",
+      "features": [
+        "enable-rtti"
+      ]
+    },
+    "magic-enum",
+    "scnlib",
+    "spdlog"
+  ]
+}
