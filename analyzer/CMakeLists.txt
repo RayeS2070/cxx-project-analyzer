@@ -21,9 +21,15 @@ add_subdirectory(src)
 
 add_subdirectory(tests)
 
+target_link_libraries(${CXXA_MODULE}
+        PRIVATE
+        fmt::fmt
+        spdlog::spdlog
+)
+
 # Link against LLVM libraries
 target_link_libraries(${CXXA_MODULE}
-        PUBLIC
+        PRIVATE
         clang
         clangSupport
         clangAST
