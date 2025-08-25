@@ -8,7 +8,7 @@
     {
       "kind": "git",
       "repository": "https://github.com/RayeS2070/vcpkg-registry",
-      "baseline": "445676b2b50076051c801c1d7b2795db4d6efa41",
+      "baseline": "e56402d8d85ac038de6b5023beffdb1fa471609d",
       "packages": [
         "llvm"
       ]

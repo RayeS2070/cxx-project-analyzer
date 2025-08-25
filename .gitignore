@@ -3,7 +3,7 @@
 .vscode
 
 # build
-build*
+build*/
 
 # hack
 third_party

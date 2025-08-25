@@ -23,7 +23,10 @@
     {
       "name": "llvm",
       "features": [
-        "enable-rtti"
+        "enable-rtti",
+        "clang",
+        "clang-tools-extra",
+        "utils"
       ]
     },
     "magic-enum",
