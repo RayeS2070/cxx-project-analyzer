@@ -2,11 +2,12 @@
 
 #include <analyzer/analyzer.hpp>
 
-#include <filesystem>
 #include <iterator>
 
 TEST(SampleSuite, Sample) {
-  const char* argv[] = {"", CXXAT_SAMPLE_SOURCE, "--"};
+  const char* argv[] = {
+      "", CXXAT_SAMPLE_SOURCE,
+      "-extra-arg=-I/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/include", "--"};
 
-  ASSERT_EQ(cxxa::Run(std::size(argv), argv), 0);
+  ASSERT_EQ(cxxa::Run(argv), 0);
 }

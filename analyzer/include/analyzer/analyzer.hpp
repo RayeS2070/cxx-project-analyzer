@@ -1,7 +1,9 @@
 #pragma once
 
+#include <span>
+
 namespace cxxa {
 
-auto Run(int argc, const char** argv) -> int;
+auto Run(std::span<const char *> argv) -> int;
 
 }
